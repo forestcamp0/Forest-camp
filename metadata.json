@@ -1,0 +1,6 @@
+{
+  "name": "Giftcode Token Generator",
+  "description": "Enter your UID and gift code to generate your unique Token ID.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
